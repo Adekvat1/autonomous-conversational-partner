@@ -25,6 +25,7 @@ def commands(text):
         with open("history.json", "w", encoding="UTF-8") as f:
             json.dump(history, f)
         return True
+    return True
 
 delay = 60 # +- noise()
 
