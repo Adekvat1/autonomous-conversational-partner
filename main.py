@@ -8,7 +8,7 @@ def clear(): os.system('cls') if os.name == 'nt' else os.system('clear')
 
 def noise(range): return random.randint(-range, range)
 
-def sakura_say(text: str):
+def notify(text: str):
     chunks = text.split()
 
     notification.notify(
@@ -57,7 +57,7 @@ while True:
         print(user_is_asleep)
         response = Model.get_response(history)
         print("\nsakura: "+response["content"])
-        sakura_say(response["content"])
+        notify(response["content"])
         history.append(response)
 
     tick += 1
